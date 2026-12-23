@@ -11,8 +11,8 @@ interface IERC20 {
     function transfer(address, uint256) external returns (bool);
 }
 
-/// Fork of Robinhood Chain mainnet (4663) with the REAL USDG and official stock tokens, addresses read on 22 Dec 2026
-///. Balances come from real holders (the deepest USDG pools), moved with vm.prank, never minted.
+/// Fork of Robinhood Chain mainnet (4663) with the REAL USDG and official stock tokens, addresses read on 22 Dec 2026.
+/// Balances come from real holders (the deepest USDG pools), moved with vm.prank, never minted.
 /// Run: node scripts/rpc-relay.mjs 7381 & forge test --fork-url http://127.0.0.1:7381 --match-contract Fork -vv
 contract SleighForkTest is Test {
     address constant USDG = 0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168;

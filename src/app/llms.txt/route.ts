@@ -34,7 +34,7 @@ export async function GET(request: Request) {
     ...p.limits.map((x) => `- ${x}`),
     "",
     "## Token",
-    `${BRAND.symbol}: ${p.token.address ?? "not launched yet"} (launches on ${LAUNCHPAD.name}${p.token.address ? `, ${LAUNCHPAD.tokenUrl(p.token.address)}` : ""}). Nothing on ${BRAND.name} needs the token. Token features are marked Concept.`,
+    `${BRAND.symbol}: ${p.token.address ?? "not launched yet"} (${p.token.address ? "launched" : "launches"} on ${LAUNCHPAD.name}${p.token.address ? `, ${LAUNCHPAD.tokenUrl(p.token.address)}` : ""}). Nothing on ${BRAND.name} needs the token. Token features are marked Concept.`,
     "",
     "## Pages",
     "- /send, /c, /new-exchange, /exchanges, /exchange/<id>, /method, /evidence, /roadmap, /token",

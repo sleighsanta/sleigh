@@ -145,7 +145,8 @@ The site offers to add it when you connect.
 
 ## Token
 
-$SLEIGH is the SLEIGH token on Robinhood Chain. It launches on Pons (ponsfamily.com/launchpad); the contract address is announced on https://sleighsanta.xyz/token at launch. It has
+$SLEIGH is the SLEIGH token on Robinhood Chain. It launched on Pons (ponsfamily.com/launchpad). Contract address: `0xe414c73d9584dde01f1ce03f158c5eff9a3bf578`, the only one, also shown on
+https://sleighsanta.xyz/token. It has
 no promised value and nothing on the site needs it. Token features (bigger exchanges and greeting cards for holders) are Concept.
 
 ## Deploy your own
